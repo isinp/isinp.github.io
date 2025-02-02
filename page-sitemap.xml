@@ -38,7 +38,10 @@
 	</url>
 	<url>
 		<loc>https://isinp.github.io/posters-past-isinp-events/</loc>
-		<lastmod>2025-01-30T18:13:49+00:00</lastmod>
+		<lastmod>2025-02-02T02:09:47+00:00</lastmod>
+		<image:image>
+			<image:loc>https://isinp.github.io/wp-content/uploads/2025/02/2022_ISINP_countries_H500.png</image:loc>
+		</image:image>
 		<image:image>
 			<image:loc>https://isinp.github.io/wp-content/uploads/2025/01/ISINP-2022-Poster-H550px.jpg</image:loc>
 		</image:image>
@@ -46,10 +49,16 @@
 			<image:loc>https://isinp.github.io/wp-content/uploads/2025/01/ISINP-2022-Past-Events-Poster-H550px.jpg</image:loc>
 		</image:image>
 		<image:image>
+			<image:loc>https://isinp.github.io/wp-content/uploads/2025/02/2019_ISINP_countries_H500.png</image:loc>
+		</image:image>
+		<image:image>
 			<image:loc>https://isinp.github.io/wp-content/uploads/2025/01/ISINP-2019-Poster-H550.jpg</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>https://isinp.github.io/wp-content/uploads/2025/01/ISINP-2019-Past-Events-Poster-H550px.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://isinp.github.io/wp-content/uploads/2025/02/2017_ISINP_countries_H500.png</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>https://isinp.github.io/wp-content/uploads/2025/01/ISINP-2017-Poster-H550px.jpg</image:loc>
