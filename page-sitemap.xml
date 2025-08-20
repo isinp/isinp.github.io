@@ -45,8 +45,24 @@
 		</image:image>
 	</url>
 	<url>
+		<loc>https://isinp.github.io/past-schools/</loc>
+		<lastmod>2025-08-20T20:54:10+00:00</lastmod>
+		<image:image>
+			<image:loc>https://isinp.github.io/wp-content/uploads/2025/08/header_v2_ISINP-2025-1000px.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://isinp.github.io/wp-content/uploads/2024/10/header_with_comma.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://isinp.github.io/wp-content/uploads/2024/10/header-1.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://isinp.github.io/wp-content/uploads/2024/10/header.png</image:loc>
+		</image:image>
+	</url>
+	<url>
 		<loc>https://isinp.github.io/posters-past-isinp-events/</loc>
-		<lastmod>2025-08-20T12:29:05+00:00</lastmod>
+		<lastmod>2025-08-20T21:05:33+00:00</lastmod>
 		<image:image>
 			<image:loc>https://isinp.github.io/wp-content/uploads/2025/08/2025_ISINP_countries_H500.png</image:loc>
 		</image:image>
@@ -109,22 +125,6 @@
 		</image:image>
 		<image:image>
 			<image:loc>https://isinp.github.io/wp-content/uploads/2025/01/ISINP-2017-Past-Events-Poster-H550px.jpg</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc>https://isinp.github.io/past-schools/</loc>
-		<lastmod>2025-08-20T20:54:10+00:00</lastmod>
-		<image:image>
-			<image:loc>https://isinp.github.io/wp-content/uploads/2025/08/header_v2_ISINP-2025-1000px.png</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://isinp.github.io/wp-content/uploads/2024/10/header_with_comma.png</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://isinp.github.io/wp-content/uploads/2024/10/header-1.png</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://isinp.github.io/wp-content/uploads/2024/10/header.png</image:loc>
 		</image:image>
 	</url>
 </urlset>
