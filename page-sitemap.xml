@@ -2,12 +2,15 @@
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<url>
 		<loc>https://isinp.github.io/</loc>
-		<lastmod>2026-12-23T03:45:11+00:00</lastmod>
+		<lastmod>2026-12-23T21:42:50+00:00</lastmod>
 		<image:image>
 			<image:loc>https://isinp.github.io/wp-content/uploads/2025/08/icon.png</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>https://isinp.github.io/wp-content/uploads/2024/10/frontiers_x_logo-1.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://isinp.github.io/wp-content/uploads/2026/12/Keck-Acknowledge-700px.png</image:loc>
 		</image:image>
 	</url>
 	<url>
